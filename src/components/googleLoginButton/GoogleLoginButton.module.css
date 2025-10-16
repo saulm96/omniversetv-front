@@ -1,0 +1,27 @@
+.googleBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  width: 100%;
+  padding: 0.75rem;
+  background-color: #ffffff;
+  color: #374151;
+  font-weight: bold;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.2s, border-color 0.2s;
+  font-size: 1rem;
+}
+
+.googleBtn:hover {
+  background-color: #f9fafb;
+  border-color: #a1a1aa;
+}
+
+.googleIcon {
+  width: 20px;
+  height: 20px;
+}

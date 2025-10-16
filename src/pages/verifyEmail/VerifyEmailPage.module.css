@@ -1,0 +1,38 @@
+.container {
+  max-width: 500px;
+  margin: 4rem auto;
+  padding: 2rem;
+  text-align: center;
+  background-color: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+}
+.title {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+.message {
+  margin-top: 1rem;
+  font-size: 1.1rem;
+  min-height: 2em;
+}
+.success {
+  color: #16a34a;
+}
+.error {
+  color: #ef4444;
+}
+.loginButton {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 0.75rem 1.5rem;
+  background-color: #2563eb;
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+.loginButton:hover {
+  background-color: #1d4ed8;
+}
